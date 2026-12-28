@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/solvers-HiGHS%20%7C%20SCIP%20%7C%20CBC-A51C30" alt="Solvers: HiGHS, SCIP, CBC">
 </p>
 
-A facility location problem was formulated in four ways and solved with three open source solvers: [HiGHS](https://highs.dev), [SCIP](https://www.scipopt.org) and [CBC](https://github.com/coin-or/Cbc). The aim was to see how the model and the work done before the solver starts affect the result.
+A facility location problem was set up in four ways and solved with three open source solvers: [HiGHS](https://highs.dev), [SCIP](https://www.scipopt.org) and [CBC](https://github.com/coin-or/Cbc). The aim was to see how the model and the work done before the solver starts affect the result.
 
 This page is a short summary; the methods and results are explained in detail in the [report (PDF)](report/one-problem-four-models-three-solvers.pdf).
 
